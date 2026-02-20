@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meshaal Alotaibi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Cairo', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  overflow:hidden;
+  background:linear-gradient(-45deg,#0f0f0f,#1a1a1a,#111,#000);
+  background-size:400% 400%;
+  animation:gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.container{
+  backdrop-filter:blur(15px);
+  background:rgba(0,0,0,0.6);
+  padding:50px;
+  border-radius:25px;
+  box-shadow:0 0 40px rgba(0,255,255,0.2);
+  animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+h1{
+  font-size:50px;
+  margin-bottom:10px;
+  letter-spacing:2px;
+}
+
+p{
+  color:#bbb;
+  margin-bottom:25px;
+}
+
+.button{
+  display:inline-block;
+  padding:12px 30px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  background:linear-gradient(90deg,#00ffff,#ff00ff);
+  color:black;
+  transition:0.4s;
+}
+
+.button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #00ffff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>مشعل العتيبي</h1>
+  <p>Gamer • Tech Enthusiast • Creative Mind</p>
+  <a href="https://discord.com/users/YourID" class="button">Discord</a>
+</div>
+
+</body>
+</html>
